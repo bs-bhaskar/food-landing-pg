@@ -8,7 +8,7 @@ This project features a clean food-themed design with a navigation bar, social m
 
 ## 🌐 Live Demo
 
-🔗 [View Live Website](YOUR-LIVE-LINK-HERE)
+🔗 [View Live Website](https://food-landing-pg.vercel.app/)
 
 ---
 
@@ -108,7 +108,7 @@ CSS is used for:
 
 1. Clone this repository:
 
-git clone YOUR-GITHUB-REPOSITORY-LINK
+[GITHUB-REPOSITORY-LINK](https://github.com/bs-bhaskar/food-landing-pg.git)
 
 2. Open the project folder.
 
